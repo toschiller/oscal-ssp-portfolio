@@ -20,6 +20,11 @@ Die NIST OSCAL CLI unterstützt die Validierung von SSP-Dateien direkt über die
 
 ```bash
 oscal-cli ssp validate src/SSP-BSI.json
+
+## Screenshot der Validierung
+
+![OSCAL SSP Validierung](./docs/screenshot-validate-success.jpg)
+
 ```
 
 Eine validierte SSP ist wichtig, weil viele Tools voraussetzen, dass die Datei schema- und constraint-konform ist.
