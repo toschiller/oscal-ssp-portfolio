@@ -23,9 +23,8 @@ oscal-cli ssp validate src/SSP-BSI.json
 
 ## Screenshot der Validierung
 
-![OSCAL SSP Validierung](https://raw.githubusercontent.com/toschiller/oscal-ssp-portfolio/main/docs/screenshot-validate-success.jpg)
-
 ```
+![OSCAL SSP Validierung](https://raw.githubusercontent.com/toschiller/oscal-ssp-portfolio/main/docs/screenshot-validate-success.jpg)
 
 Eine validierte SSP ist wichtig, weil viele Tools voraussetzen, dass die Datei schema- und constraint-konform ist.
 
