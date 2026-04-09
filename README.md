@@ -23,7 +23,7 @@ oscal-cli ssp validate src/SSP-BSI.json
 
 ## Screenshot der Validierung
 
-![OSCAL SSP Validierung](/toschiller/oscal-ssp-portfolio/blob/main/docs/screenshot-validate-success.jpg)
+![OSCAL SSP Validierung](https://raw.githubusercontent.com/toschiller/oscal-ssp-portfolio/main/docs/screenshot-validate-success.jpg)
 
 ```
 
